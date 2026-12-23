@@ -82,7 +82,7 @@
     "firebase-admin": "^11.10.1",
     "helmet": "^7.0.0",
     "http": "^0.0.1-security",
-    "joi": "^17.9.2",
+    "joi": "^17.13.9",
     "module-alias": "^2.2.3",
     "mongodb-memory-server": "^8.13.0",
     "mongoose": "^7.4.1",
